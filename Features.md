@@ -1,5 +1,3 @@
-# Features
-***
 ## Current Version
 Currently SmellyBot has a few basic features that are implemented:
 - Triggers events in discord and returns messages to keep people informed.
