@@ -1,4 +1,3 @@
-# Commands
 ## Current Version
 * !roll [minimum]-[maximum]
 * !slots
