@@ -14,4 +14,4 @@ In the future SmellyBot will be expanded by adding the following:
 - Add a properties file where you can easily adjust settings.
 
 ## Requests
-In the future, I will be considering implementing requests from users.
+In the future, I will be considering implementing requests from users. For now though I will just focus on improving the bot and making it more efficient.
