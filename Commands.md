@@ -1,10 +1,10 @@
 # Commands
 ## Current Version
-!roll [minimum]-[maximum] \n
-!slots \n
-!Hi / !HI / !hi \n
-!Hello / !HELLO / !hello \n
-!Dokus / !DOKUS / !dokus \n
+!roll [minimum]-[maximum]
+!slots
+!Hi / !HI / !hi
+!Hello / !HELLO / !hello
+!Dokus / !DOKUS / !dokus
 
 ## Future Versions
 - Ability to add bet amount to !roll and !slots.
