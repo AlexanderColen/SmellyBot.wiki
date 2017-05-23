@@ -1,6 +1,6 @@
 ## Current Version
 Currently SmellyBot has a few basic features that are implemented:
-- Triggers events in discord and returns messages to keep people informed.
+- Triggers events in discord and returns messages to keep people informed. Can toggle and dynamically assign these to certain channels.
 - Rolling random numbers.
 - Playing the slot machine with random outcome.
 
