@@ -6,7 +6,6 @@ Currently SmellyBot has a few basic features that are implemented:
 
 ## Upcoming Versions
 In the future SmellyBot will be expanded by adding the following:
-- Custom prefix to be set by owner.
 - Able to set permissions for different roles.
 - Ability to make command only useful for certain channels.
 - Add a properties file where you can easily adjust settings.
