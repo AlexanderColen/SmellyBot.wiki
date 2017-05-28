@@ -1,13 +1,13 @@
 ## Current Version
-`* !roll <minimum>-<maximum>`
-`* !slots`
-`* !Hi / !HI / !hi`
-`* !Hello / !HELLO / !hello`
-`* !Dokus / !DOKUS / !dokus`
-`* !toggleall`
-`* !toggleuser / !toggleuser <welcomeChannelName> <eventsChannelName>`
-`* !togglechannel / !togglechannel welcomeChannelName> <eventsChannelName>`
-`* !togglerole / !togglerole <welcomeChannelName> <eventsChannelName>`
+`* !roll <minimum>-<maximum>
+`* !slots
+`* !Hi / !HI / !hi
+`* !Hello / !HELLO / !hello
+`* !Dokus / !DOKUS / !dokus
+`* !toggleall
+`* !toggleuser / !toggleuser <welcomeChannelName> <eventsChannelName>
+`* !togglechannel / !togglechannel welcomeChannelName> <eventsChannelName>
+`* !togglerole / !togglerole <welcomeChannelName> <eventsChannelName>
 `* !addcommand <commandname> <commandresponse>`
 
 ## Future Versions
