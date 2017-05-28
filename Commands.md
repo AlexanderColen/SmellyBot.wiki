@@ -1,8 +1,6 @@
 ## Current Version
 * `!roll <minimum>-<maximum>`
 * `!slots`
-* `!Hi / !HI / !hi`
-* `!Hello / !HELLO / !hello`
 * `!Dokus / !DOKUS / !dokus`
 * `!toggleall`
 * `!toggleuser / !toggleuser <welcomeChannelName> <eventsChannelName>`
