@@ -5,10 +5,10 @@
 * !Hello / !HELLO / !hello
 * !Dokus / !DOKUS / !dokus
 * !toggleall
-* !toggleuser / !toggleuser <welcomeChannelParam> <eventsChannelParam>
-* !togglechannel / !togglechannel <welcomeChannelParam> <eventsChannelParam>
-* !togglerole / !togglerole <welcomeChannelParam> <eventsChannelParam>
-* ~ !addcommand <commandname> <commandresponse>
+* !toggleuser / !toggleuser welcomeChannelName eventsChannelName
+* !togglechannel / !togglechannel welcomeChannelName eventsChannelName
+* !togglerole / !togglerole welcomeChannelName eventsChannelName
+* !addcommand commandname commandresponse
 
 ## Future Versions
 - Ability to add bet amount to !roll and !slots.
