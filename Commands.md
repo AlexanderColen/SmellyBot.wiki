@@ -8,7 +8,7 @@
 * !toggleuser / !toggleuser <welcomeChannelParam> <eventsChannelParam>
 * !togglechannel / !togglechannel <welcomeChannelParam> <eventsChannelParam>
 * !togglerole / !togglerole <welcomeChannelParam> <eventsChannelParam>
-* !addcommand <commandname> <commandresponse>
+* ~ !addcommand <commandname> <commandresponse>
 
 ## Future Versions
 - Ability to add bet amount to !roll and !slots.
