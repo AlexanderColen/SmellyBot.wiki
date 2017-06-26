@@ -9,7 +9,7 @@
 * `!addcommand <commandname> <commandresponse>` _(Longer response possible)_
 * `!assignrole <rolename>` _(Multiple rolenames possible)_
 * `!removerole <rolename>` _(Multiple rolenames possible)_
-* `!save
+* `!save`
 
 ## Future Versions
 - Ability to add bet amount to !roll and !slots.
