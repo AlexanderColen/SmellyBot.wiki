@@ -1,2 +1,1 @@
-© 2017 - SmellyAlex
-Feel free to use or expand this bot.
+© 2017 ~ SmellyAlex ~ _Feel free to use or expand this bot._
