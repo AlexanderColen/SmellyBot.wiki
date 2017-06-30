@@ -9,9 +9,11 @@
 * `assignrole <rolename>` _(Multiple rolenames possible)_
 * `removerole <rolename>` _(Multiple rolenames possible)_
 * `save` _(Saves the changes made to the Settings file.)_
+
 ### Gambling
 * `roll <minimum>-<maximum>` _(Rolls a random number between the minimum and maximum.)_
 * `slots`
+
 ###League
 * `level <region> <summonerName>` _(Displays the level of the summoner.)_
 * `rank <region> <summonerName>` _(Displays the rank(s) of the summoner.)_
