@@ -12,9 +12,9 @@
 
 ### Gambling
 * `roll <minimum>-<maximum>` _(Rolls a random number between the minimum and maximum.)_
-* `slots` _(Fakes a slot machine.)_
+* `slots`
 
-###League
+### League
 * `level <region> <summonerName>` _(Displays the level of the summoner.)_
 * `rank <region> <summonerName>` _(Displays the rank(s) of the summoner.)_
 * `currentgame <region> <summonerName>` _(Displays information about the current game that the summoner is in.)_
