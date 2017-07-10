@@ -10,15 +10,6 @@
 * `assignrole <rolename>` _(Multiple rolenames possible)_
 * `removerole <rolename>` _(Multiple rolenames possible)_
 
-### Admin **(These commands only work if the user has administrator privileges)**
-* `toggleall` _(Toggles all discord event notifications.)_
-* `toggleuser / toggleuser <welcomeChannelName> <eventsChannelName>`
-* `togglechannel / togglechannel <welcomeChannelName> <eventsChannelName>`
-* `togglerole / togglerole <welcomeChannelName> <eventsChannelName>`
-* `addcommand <commandname> <commandresponse>` _(Longer response possible)_
-* `save` _(Saves the changes made to the Settings file.)_
-* `disconnect` _(Disconnects the bot from the server & quits the application.)_
-
 ### Gambling
 * `roll <minimum>-<maximum>` _(Rolls a random number between the minimum and maximum.)_
 * `slots <amount>` _(Bets the amount and generates a slot machine with outcome.)_
@@ -34,6 +25,15 @@
 * `lore <championName>` _(Displays the lore of the champion.)_
 * `counter <championName>` _(Displays some tips to counter the champion.)_
 * `howto <championName>` _(Displays some tips on how to play the champion.)_
+
+### Admin **(These commands only work if the user has administrator privileges)**
+* `toggleall` _(Toggles all discord event notifications.)_
+* `toggleuser / toggleuser <welcomeChannelName> <eventsChannelName>`
+* `togglechannel / togglechannel <welcomeChannelName> <eventsChannelName>`
+* `togglerole / togglerole <welcomeChannelName> <eventsChannelName>`
+* `addcommand <commandname> <commandresponse>` _(Longer response possible)_
+* `save` _(Saves the changes made to the Settings file.)_
+* `disconnect` _(Disconnects the bot from the server & quits the application.)_
 
 ## Future Versions
 * Nothing planned for now.
