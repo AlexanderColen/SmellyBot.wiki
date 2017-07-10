@@ -3,9 +3,10 @@ Currently SmellyBot has a few basic features that are implemented:
 - Uses a Settings file to keep track of settings such as prefix.
 - Dynamically adding basic commands with responses.
 - Dynamically assigning/removing roles.
-- Triggers events in discord and returns messages to keep people informed. Can toggle and dynamically assign these to certain channels.
+- Triggers events in discord and returns messages to keep people informed. Admins can toggle and dynamically assign these to certain channels.
 - Rolling random numbers.
-- Playing the slot machine with random outcome.
+- Gambling at a slot machine.
+- Fetch League of Legends information regarding Summoners, Champions or Server status from Riot's API.
 
 ## Upcoming Versions
 In the future SmellyBot will be expanded by adding the following:
