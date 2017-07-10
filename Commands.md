@@ -4,10 +4,13 @@
 * `league` _(Displays league-related commands to the user directly.)_
 * `admin` _(Displays admin-related commands to the user directly.)_
 * `gambling` _(Displays gambling-related commands to the user directly.)_
+* `roles` _(Displays role-related commands to the user directly.)_
+
+### Roles
 * `assignrole <rolename>` _(Multiple rolenames possible)_
 * `removerole <rolename>` _(Multiple rolenames possible)_
 
-### Admin
+### Admin **(These commands only work if the user has administrator privileges)**
 * `toggleall` _(Toggles all discord event notifications.)_
 * `toggleuser / toggleuser <welcomeChannelName> <eventsChannelName>`
 * `togglechannel / togglechannel <welcomeChannelName> <eventsChannelName>`
