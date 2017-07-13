@@ -34,6 +34,8 @@
 * `addcommand <commandname> <commandresponse>` _(Longer response possible)_
 * `save` _(Saves the changes made to the Settings file.)_
 * `disconnect` _(Disconnects the bot from the server & quits the application.)_
+* `clear` _(Clears all of SmellyBot's messages from the channel.)_
+* `clearall` _(Clears every message from the channel.)_
 
 ## Future Versions
 * Nothing planned for now.
