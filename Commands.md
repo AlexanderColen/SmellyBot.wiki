@@ -25,6 +25,7 @@
 * `lore <championName>` _(Displays the lore of the champion.)_
 * `counter <championName>` _(Displays some tips to counter the champion.)_
 * `howto <championName>` _(Displays some tips on how to play the champion.)_
+* `rankedstats <region> <championName> <summonerName>` _(Displays champion statistics for a summoner this ranked season.)_
 
 ### Admin **(These commands only work if the user has administrator privileges)**
 * `toggleall` _(Toggles all discord event notifications.)_
