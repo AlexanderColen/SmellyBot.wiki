@@ -15,6 +15,7 @@
 * `slots <amount>` _(Bets the amount and generates a slot machine with outcome.)_
 * `checkcash` _(Checks the balance of the user in SmellyBank.)_
 * `startgambling` _(Checks the balance of the user in SmellyBank.)_
+* `leaderboard` _(Displays the top 5 gamblers.)_
 
 ### League
 * `level <region> <summonerName>` _(Displays the level of the summoner.)_
@@ -39,4 +40,4 @@
 * `clearall` _(Clears every message from the channel.)_
 
 ## Future Versions
-* Nothing planned for now.
+* `winrate <summonerName>` commands that will display the winrate of a specific summoner in ranked.
