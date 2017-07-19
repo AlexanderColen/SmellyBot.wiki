@@ -40,4 +40,4 @@
 * `clearall` _(Clears every message from the channel.)_
 
 ## Future Versions
-* `winrate <summonerName>` commands that will display the winrate of a specific summoner in ranked.
+???
