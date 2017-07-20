@@ -40,5 +40,6 @@
 * `clear` _(Clears all of SmellyBot's messages from the channel.)_
 * `clearall` _(Clears every message from the channel.)_
 
+
 ## Future Versions
 ???
