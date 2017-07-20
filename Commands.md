@@ -41,7 +41,6 @@
 * `clearall` _(Clears every message from the channel.)_
 
 ***
-***
 
 ## Future Versions
 ???
